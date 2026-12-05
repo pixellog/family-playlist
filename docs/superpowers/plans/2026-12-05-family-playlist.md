@@ -48,7 +48,7 @@
 - [ ] **Step 2:** `node --test family-playlist/` 실행 → 모듈 없음으로 FAIL
 - [ ] **Step 3:** `playlist.js` 구현 — `new URL()`로 파싱, 호스트가 `music.apple.com` 또는 `embed.music.apple.com`일 때만 `https://embed.music.apple.com` + pathname 반환, 실패 시 `null`
 - [ ] **Step 4:** `node --test family-playlist/` → PASS
-- [ ] **Step 5:** `index.html` 작성 — `<script type="module">`로 불러와 iframe 생성(`allow="autoplay *; encrypted-media *; clipboard-write"`, `sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation-by-user-activation"`, height 450, width 100%), `null`이면 오류 문구. viewport·홈 화면 메타 태그, 다크 배경, 제목·안내 문구.
+- [ ] **Step 5:** `index.html` 작성 — `<script type="module">`로 불러와 iframe 생성(`allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write"`, `sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"`, height 450, width 100%), `null`이면 오류 문구. viewport·홈 화면 메타 태그, 다크 배경, 제목·안내 문구.
 - [ ] **Step 6:** 브라우저 미리보기(로컬 정적 서버)에서 확인: 콘솔 오류 없음, iframe src가 위 임베드 주소, 375px 폭에서 `document.documentElement.scrollWidth <= 375`
 - [ ] **Step 7:** `git init` 후 커밋 `feat: 가족 플레이리스트 페이지`
 

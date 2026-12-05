@@ -22,4 +22,7 @@ test("잘못된 링크는 null", () => {
   assert.equal(toEmbedUrl(""), null);
   assert.equal(toEmbedUrl("hello"), null);
   assert.equal(toEmbedUrl("https://example.com/playlist/pl.abc"), null);
+  assert.equal(toEmbedUrl("http://music.apple.com/kr/playlist/todays-hits/pl.f4d106fed2bd41149aaacabb233eb5eb"), null);
+  assert.equal(toEmbedUrl("javascript:alert(1)"), null);
+  assert.equal(toEmbedUrl("https://music.apple.com.evil.com/kr/playlist/x/pl.abc"), null);
 });
